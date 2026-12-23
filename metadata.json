@@ -1,0 +1,6 @@
+{
+  "name": "KostCare",
+  "description": "Asisten pribadi offline anak kost untuk mengelola stok kebutuhan bulanan, rutinitas harian, dan pengeluaran dengan target anggaran.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

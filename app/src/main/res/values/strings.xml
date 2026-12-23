@@ -1,0 +1,143 @@
+<resources>
+    <string name="app_name">KostCare</string>
+
+    <!-- Navigation -->
+    <string name="nav_home">Beranda</string>
+    <string name="nav_stock">Stok</string>
+    <string name="nav_routine">Rutinitas</string>
+    <string name="nav_finance">Keuangan</string>
+
+    <!-- Greeting & Dashboard -->
+    <string name="greeting_morning">Selamat Pagi</string>
+    <string name="greeting_afternoon">Selamat Siang</string>
+    <string name="greeting_evening">Selamat Sore</string>
+    <string name="greeting_night">Selamat Malam</string>
+    <string name="dashboard_subtitle">Ringkasan kost kamu hari ini</string>
+    <string name="dashboard_expense_month">Pengeluaran Bulan Ini</string>
+    <string name="dashboard_budget_unset">Atur target anggaran di menu Keuangan</string>
+    <string name="dashboard_stock_attention">Stok Perlu Perhatian</string>
+    <string name="dashboard_stock_all_safe">Semua aman</string>
+    <string name="dashboard_stock_empty">Belum ada data stok</string>
+    <string name="dashboard_stock_summary">%1$d habis · %2$d menipis</string>
+    <string name="dashboard_quick_actions">Aksi Cepat</string>
+    <string name="quick_add_expense">Catat Keluar</string>
+    <string name="quick_check_stock">Cek Stok</string>
+    <string name="dashboard_today_routine">Rutinitas Hari Ini</string>
+    <string name="see_all">Lihat Semua</string>
+    <string name="dashboard_routine_empty_title">Belum ada rutinitas hari ini</string>
+    <string name="dashboard_routine_empty_desc">Tambahkan jadwal beres kamar, cuci baju, atau kuliah agar harimu lebih teratur.</string>
+    <string name="dashboard_add_routine">Tambah Rutinitas</string>
+    <string name="dashboard_offline_badge">100% Offline · Tersimpan di Perangkat</string>
+    <string name="cd_dashboard_hero">Ilustrasi sudut kamar kost minimalis bernuansa hijau sage</string>
+
+    <!-- Common Actions -->
+    <string name="action_save">Simpan</string>
+    <string name="action_cancel">Batal</string>
+    <string name="action_delete">Hapus</string>
+    <string name="action_edit">Ubah</string>
+    <string name="action_undo">Urungkan</string>
+    <string name="action_add">Tambah</string>
+    <string name="action_reset_filter">Reset Filter</string>
+    <string name="filter_all">Semua</string>
+
+    <!-- Stock -->
+    <string name="stock_title">Stok Kebutuhan</string>
+    <string name="stock_subtitle">Pantau barang bulanan agar tidak mendadak habis</string>
+    <string name="stock_need_buy">Perlu Dibeli</string>
+    <string name="stock_status_safe">Aman</string>
+    <string name="stock_status_low">Menipis</string>
+    <string name="stock_status_empty">Habis</string>
+    <string name="stock_cat_food">Makan</string>
+    <string name="stock_cat_bath">Mandi</string>
+    <string name="stock_cat_clean">Kebersihan</string>
+    <string name="stock_cat_other">Lainnya</string>
+    <string name="stock_empty_title">Daftar stok masih kosong</string>
+    <string name="stock_empty_desc">Catat kebutuhan seperti beras, galon, gas, sabun, atau mie instan untuk memudahkan belanja bulanan.</string>
+    <string name="stock_empty_filter_title">Tidak ada barang sesuai filter</string>
+    <string name="stock_empty_filter_desc">Coba ubah kategori atau filter status untuk melihat barang lainnya.</string>
+    <string name="stock_add_button">Tambah Barang</string>
+    <string name="stock_edit_title">Edit Barang Stok</string>
+    <string name="stock_add_title">Tambah Barang Stok</string>
+    <string name="stock_name_label">Nama Barang</string>
+    <string name="stock_name_hint">Contoh: Galon air, Beras, Sabun mandi</string>
+    <string name="stock_qty_label">Jumlah / Catatan (Opsional)</string>
+    <string name="stock_qty_hint">Contoh: 1 galon, 2 pcs, 5 bungkus</string>
+    <string name="stock_category_label">Kategori</string>
+    <string name="stock_status_label">Status Stok</string>
+    <string name="stock_tap_status_hint">Ketuk label status untuk ubah cepat</string>
+    <string name="stock_error_name">Nama barang wajib diisi</string>
+    <string name="stock_deleted_msg">%1$s dihapus dari stok</string>
+    <string name="cd_empty_stock">Ilustrasi rak kebutuhan kost kosong</string>
+
+    <!-- Routine -->
+    <string name="routine_title">Rutinitas Harian</string>
+    <string name="routine_subtitle">Jadwal dan kebiasaan kecil agar kamar tetap nyaman</string>
+    <string name="routine_progress_title">Progres Hari Ini</string>
+    <string name="routine_progress_count">%1$d dari %2$d selesai</string>
+    <string name="routine_repeat_daily">Harian</string>
+    <string name="routine_repeat_once">Sekali saja</string>
+    <string name="routine_reset_info">Rutinitas Harian otomatis reset setiap ganti hari</string>
+    <string name="routine_empty_title">Belum ada rutinitas tercatat</string>
+    <string name="routine_empty_desc">Mulai susun jadwal seperti beres kamar, cuci baju, jadwal kuliah, atau piket.</string>
+    <string name="routine_add_button">Buat Rutinitas</string>
+    <string name="routine_add_title">Tambah Rutinitas</string>
+    <string name="routine_edit_title">Edit Rutinitas</string>
+    <string name="routine_name_label">Nama Kegiatan</string>
+    <string name="routine_name_hint">Contoh: Beres-beres kamar, Cuci baju</string>
+    <string name="routine_time_label">Jam / Waktu</string>
+    <string name="routine_pick_time">Pilih Waktu</string>
+    <string name="routine_repeat_label">Pengulangan</string>
+    <string name="routine_error_name">Nama kegiatan wajib diisi</string>
+    <string name="routine_deleted_msg">Rutinitas \"%1$s\" dihapus</string>
+    <string name="cd_empty_routine">Ilustrasi papan daftar rutinitas kosong</string>
+    <string name="routine_all_done">Semua rutinitas hari ini beres!</string>
+    <string name="routine_remaining">%1$d kegiatan tersisa</string>
+
+    <!-- Finance -->
+    <string name="finance_title">Keuangan Kost</string>
+    <string name="finance_subtitle">Catat pengeluaran harian dan pantau anggaran bulanan</string>
+    <string name="finance_month_total">Total Bulan Ini</string>
+    <string name="finance_today_total">Hari Ini</string>
+    <string name="finance_budget_title">Target Anggaran Bulanan</string>
+    <string name="finance_budget_set">Atur Target</string>
+    <string name="finance_budget_edit">Ubah Target</string>
+    <string name="finance_budget_remaining">Sisa %1$s dari %2$s</string>
+    <string name="finance_budget_over">Melebihi anggaran %1$s</string>
+    <string name="finance_budget_empty">Belum diatur. Tetapkan batas agar pengeluaran lebih terkontrol.</string>
+    <string name="finance_budget_dialog_title">Target Anggaran Bulan Ini</string>
+    <string name="finance_budget_dialog_hint">Contoh: 1.500.000</string>
+    <string name="finance_budget_remove">Hapus Target</string>
+    <string name="finance_budget_error">Masukkan nominal anggaran yang valid</string>
+    <string name="finance_history_title">Riwayat Transaksi</string>
+    <string name="finance_empty_title">Belum ada catatan pengeluaran</string>
+    <string name="finance_empty_desc">Mulai catat pengeluaran harianmu untuk memantau ke mana uang bulanan pergi.</string>
+    <string name="finance_empty_filter_title">Tidak ada transaksi di kategori ini</string>
+    <string name="finance_empty_filter_desc">Coba pilih kategori lain atau catat pengeluaran baru.</string>
+    <string name="finance_add_button">Catat Pengeluaran</string>
+    <string name="finance_add_title">Catat Pengeluaran</string>
+    <string name="finance_amount_label">Nominal (Rupiah)</string>
+    <string name="finance_amount_hint">Contoh: 25.000</string>
+    <string name="finance_category_label">Kategori</string>
+    <string name="finance_note_label">Catatan Singkat (Opsional)</string>
+    <string name="finance_note_hint">Contoh: Nasi padang, Isi galon</string>
+    <string name="finance_date_label">Tanggal</string>
+    <string name="finance_error_amount">Masukkan nominal lebih dari Rp 0</string>
+    <string name="finance_deleted_msg">Pengeluaran %1$s dihapus</string>
+    <string name="cd_empty_finance">Ilustrasi dompet dan toples tabungan kosong</string>
+    <string name="finance_cat_food">Makan</string>
+    <string name="finance_cat_transport">Transportasi</string>
+    <string name="finance_cat_kost">Kebutuhan Kost</string>
+    <string name="finance_cat_fun">Hiburan</string>
+    <string name="finance_cat_other">Lainnya</string>
+    <string name="date_today">Hari ini</string>
+    <string name="date_yesterday">Kemarin</string>
+
+    <!-- Accessibility Content Descriptions -->
+    <string name="cd_edit_item">Edit %1$s</string>
+    <string name="cd_delete_item">Hapus %1$s</string>
+    <string name="cd_toggle_routine">Tandai %1$s selesai</string>
+    <string name="cd_add_fab">Tambah data baru</string>
+    <string name="cd_open_budget">Atur target anggaran bulanan</string>
+    <string name="cd_pick_date">Pilih tanggal transaksi</string>
+    <string name="cd_pick_time">Pilih waktu rutinitas</string>
+</resources>
