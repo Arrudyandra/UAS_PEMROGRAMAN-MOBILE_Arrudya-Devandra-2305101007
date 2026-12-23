@@ -4,10 +4,10 @@
 
 - Nama: Arrudya Devandra
 - NIM: 2305101007
-- Kelas: [Isi Kelas]
-- Program Studi: [Isi Program Studi]
+- Kelas: 7B
+- Program Studi: Teknik Informatika
 - Mata Kuliah: Pemrograman Mobile
-- Tahun Akademik: [Isi Tahun Akademik]
+- Tahun Akademik: 2026-2027
 
 ## Deskripsi Proyek
 
@@ -59,10 +59,7 @@
 - Build & Tools: Android Studio, Gradle (Kotlin DSL), Android Gradle Plugin (`9.1.1`), KSP (`2.3.14`)
 - Tipografi Lokal: `Plus Jakarta Sans` dan `Inter` (dibundel di `res/font/`, tanpa Downloadable Fonts)
 
-### Backend (Jika ada)
-- Tidak ada (aplikasi dirancang **100% offline** tanpa server backend, autentikasi, atau API eksternal).
-
-### Database (Jika ada)
+### Database 
 - DBMS: SQLite lokal melalui **Android Jetpack Room (`2.7.0`)**
 - Nama Database: `kostcare_local.db`
 - Tabel / Entity:
